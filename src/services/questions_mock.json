@@ -1,0 +1,1472 @@
+[
+  {
+    "id": "q-1",
+    "subject": "Português",
+    "difficulty": "easy",
+    "statement": "Pergunta de Português nível EASY - Número 1 (Ref: 1)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-06-11"
+  },
+  {
+    "id": "q-2",
+    "subject": "Ciências",
+    "difficulty": "easy",
+    "statement": "Pergunta de Ciências nível EASY - Número 2 (Ref: 2)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-06-12"
+  },
+  {
+    "id": "q-3",
+    "subject": "Português",
+    "difficulty": "easy",
+    "statement": "Pergunta de Português nível EASY - Número 3 (Ref: 3)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-07-13"
+  },
+  {
+    "id": "q-4",
+    "subject": "Geografia",
+    "difficulty": "easy",
+    "statement": "Pergunta de Geografia nível EASY - Número 4 (Ref: 4)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-06-14"
+  },
+  {
+    "id": "q-5",
+    "subject": "Português",
+    "difficulty": "easy",
+    "statement": "Pergunta de Português nível EASY - Número 5 (Ref: 5)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-02-15"
+  },
+  {
+    "id": "q-6",
+    "subject": "História",
+    "difficulty": "easy",
+    "statement": "Pergunta de História nível EASY - Número 6 (Ref: 6)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-03-16"
+  },
+  {
+    "id": "q-7",
+    "subject": "História",
+    "difficulty": "easy",
+    "statement": "Pergunta de História nível EASY - Número 7 (Ref: 7)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-05-17"
+  },
+  {
+    "id": "q-8",
+    "subject": "Matemática",
+    "difficulty": "easy",
+    "statement": "Pergunta de Matemática nível EASY - Número 8 (Ref: 8)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-04-18"
+  },
+  {
+    "id": "q-9",
+    "subject": "Português",
+    "difficulty": "easy",
+    "statement": "Pergunta de Português nível EASY - Número 9 (Ref: 9)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-03-19"
+  },
+  {
+    "id": "q-10",
+    "subject": "Geografia",
+    "difficulty": "easy",
+    "statement": "Pergunta de Geografia nível EASY - Número 10 (Ref: 10)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-06-20"
+  },
+  {
+    "id": "q-11",
+    "subject": "Ciências",
+    "difficulty": "easy",
+    "statement": "Pergunta de Ciências nível EASY - Número 11 (Ref: 11)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-05-21"
+  },
+  {
+    "id": "q-12",
+    "subject": "Geografia",
+    "difficulty": "easy",
+    "statement": "Pergunta de Geografia nível EASY - Número 12 (Ref: 12)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-01-22"
+  },
+  {
+    "id": "q-13",
+    "subject": "História",
+    "difficulty": "easy",
+    "statement": "Pergunta de História nível EASY - Número 13 (Ref: 13)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-07-23"
+  },
+  {
+    "id": "q-14",
+    "subject": "Geografia",
+    "difficulty": "easy",
+    "statement": "Pergunta de Geografia nível EASY - Número 14 (Ref: 14)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-05-24"
+  },
+  {
+    "id": "q-15",
+    "subject": "Matemática",
+    "difficulty": "easy",
+    "statement": "Pergunta de Matemática nível EASY - Número 15 (Ref: 15)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-02-10"
+  },
+  {
+    "id": "q-16",
+    "subject": "Geografia",
+    "difficulty": "easy",
+    "statement": "Pergunta de Geografia nível EASY - Número 16 (Ref: 16)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-04-11"
+  },
+  {
+    "id": "q-17",
+    "subject": "Matemática",
+    "difficulty": "easy",
+    "statement": "Pergunta de Matemática nível EASY - Número 17 (Ref: 17)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-08-12"
+  },
+  {
+    "id": "q-18",
+    "subject": "Ciências",
+    "difficulty": "easy",
+    "statement": "Pergunta de Ciências nível EASY - Número 18 (Ref: 18)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-04-13"
+  },
+  {
+    "id": "q-19",
+    "subject": "Matemática",
+    "difficulty": "easy",
+    "statement": "Pergunta de Matemática nível EASY - Número 19 (Ref: 19)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-07-14"
+  },
+  {
+    "id": "q-20",
+    "subject": "História",
+    "difficulty": "easy",
+    "statement": "Pergunta de História nível EASY - Número 20 (Ref: 20)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-08-15"
+  },
+  {
+    "id": "q-21",
+    "subject": "Matemática",
+    "difficulty": "easy",
+    "statement": "Pergunta de Matemática nível EASY - Número 21 (Ref: 21)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-01-16"
+  },
+  {
+    "id": "q-22",
+    "subject": "Ciências",
+    "difficulty": "easy",
+    "statement": "Pergunta de Ciências nível EASY - Número 22 (Ref: 22)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-07-17"
+  },
+  {
+    "id": "q-23",
+    "subject": "Português",
+    "difficulty": "easy",
+    "statement": "Pergunta de Português nível EASY - Número 23 (Ref: 23)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-03-18"
+  },
+  {
+    "id": "q-24",
+    "subject": "Ciências",
+    "difficulty": "easy",
+    "statement": "Pergunta de Ciências nível EASY - Número 24 (Ref: 24)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-05-19"
+  },
+  {
+    "id": "q-25",
+    "subject": "História",
+    "difficulty": "easy",
+    "statement": "Pergunta de História nível EASY - Número 25 (Ref: 25)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-04-20"
+  },
+  {
+    "id": "q-26",
+    "subject": "Português",
+    "difficulty": "easy",
+    "statement": "Pergunta de Português nível EASY - Número 26 (Ref: 26)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-04-21"
+  },
+  {
+    "id": "q-27",
+    "subject": "Português",
+    "difficulty": "easy",
+    "statement": "Pergunta de Português nível EASY - Número 27 (Ref: 27)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-06-22"
+  },
+  {
+    "id": "q-28",
+    "subject": "Ciências",
+    "difficulty": "easy",
+    "statement": "Pergunta de Ciências nível EASY - Número 28 (Ref: 28)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-09-23"
+  },
+  {
+    "id": "q-29",
+    "subject": "Português",
+    "difficulty": "easy",
+    "statement": "Pergunta de Português nível EASY - Número 29 (Ref: 29)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-05-24"
+  },
+  {
+    "id": "q-30",
+    "subject": "História",
+    "difficulty": "easy",
+    "statement": "Pergunta de História nível EASY - Número 30 (Ref: 30)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-01-10"
+  },
+  {
+    "id": "q-31",
+    "subject": "Português",
+    "difficulty": "easy",
+    "statement": "Pergunta de Português nível EASY - Número 31 (Ref: 31)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-06-11"
+  },
+  {
+    "id": "q-32",
+    "subject": "Matemática",
+    "difficulty": "easy",
+    "statement": "Pergunta de Matemática nível EASY - Número 32 (Ref: 32)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-03-12"
+  },
+  {
+    "id": "q-33",
+    "subject": "Português",
+    "difficulty": "easy",
+    "statement": "Pergunta de Português nível EASY - Número 33 (Ref: 33)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-02-13"
+  },
+  {
+    "id": "q-34",
+    "subject": "Matemática",
+    "difficulty": "easy",
+    "statement": "Pergunta de Matemática nível EASY - Número 34 (Ref: 34)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-03-14"
+  },
+  {
+    "id": "q-35",
+    "subject": "História",
+    "difficulty": "easy",
+    "statement": "Pergunta de História nível EASY - Número 35 (Ref: 35)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-08-15"
+  },
+  {
+    "id": "q-36",
+    "subject": "Ciências",
+    "difficulty": "medium",
+    "statement": "Pergunta de Ciências nível MEDIUM - Número 1 (Ref: 36)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-03-16"
+  },
+  {
+    "id": "q-37",
+    "subject": "Geografia",
+    "difficulty": "medium",
+    "statement": "Pergunta de Geografia nível MEDIUM - Número 2 (Ref: 37)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-06-17"
+  },
+  {
+    "id": "q-38",
+    "subject": "Ciências",
+    "difficulty": "medium",
+    "statement": "Pergunta de Ciências nível MEDIUM - Número 3 (Ref: 38)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-06-18"
+  },
+  {
+    "id": "q-39",
+    "subject": "Português",
+    "difficulty": "medium",
+    "statement": "Pergunta de Português nível MEDIUM - Número 4 (Ref: 39)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-05-19"
+  },
+  {
+    "id": "q-40",
+    "subject": "História",
+    "difficulty": "medium",
+    "statement": "Pergunta de História nível MEDIUM - Número 5 (Ref: 40)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-01-20"
+  },
+  {
+    "id": "q-41",
+    "subject": "Geografia",
+    "difficulty": "medium",
+    "statement": "Pergunta de Geografia nível MEDIUM - Número 6 (Ref: 41)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-08-21"
+  },
+  {
+    "id": "q-42",
+    "subject": "Matemática",
+    "difficulty": "medium",
+    "statement": "Pergunta de Matemática nível MEDIUM - Número 7 (Ref: 42)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-04-22"
+  },
+  {
+    "id": "q-43",
+    "subject": "Geografia",
+    "difficulty": "medium",
+    "statement": "Pergunta de Geografia nível MEDIUM - Número 8 (Ref: 43)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-09-23"
+  },
+  {
+    "id": "q-44",
+    "subject": "Português",
+    "difficulty": "medium",
+    "statement": "Pergunta de Português nível MEDIUM - Número 9 (Ref: 44)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-09-24"
+  },
+  {
+    "id": "q-45",
+    "subject": "Ciências",
+    "difficulty": "medium",
+    "statement": "Pergunta de Ciências nível MEDIUM - Número 10 (Ref: 45)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-02-10"
+  },
+  {
+    "id": "q-46",
+    "subject": "Matemática",
+    "difficulty": "medium",
+    "statement": "Pergunta de Matemática nível MEDIUM - Número 11 (Ref: 46)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-02-11"
+  },
+  {
+    "id": "q-47",
+    "subject": "Matemática",
+    "difficulty": "medium",
+    "statement": "Pergunta de Matemática nível MEDIUM - Número 12 (Ref: 47)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-04-12"
+  },
+  {
+    "id": "q-48",
+    "subject": "Português",
+    "difficulty": "medium",
+    "statement": "Pergunta de Português nível MEDIUM - Número 13 (Ref: 48)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-09-13"
+  },
+  {
+    "id": "q-49",
+    "subject": "História",
+    "difficulty": "medium",
+    "statement": "Pergunta de História nível MEDIUM - Número 14 (Ref: 49)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-01-14"
+  },
+  {
+    "id": "q-50",
+    "subject": "História",
+    "difficulty": "medium",
+    "statement": "Pergunta de História nível MEDIUM - Número 15 (Ref: 50)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-07-15"
+  },
+  {
+    "id": "q-51",
+    "subject": "Matemática",
+    "difficulty": "medium",
+    "statement": "Pergunta de Matemática nível MEDIUM - Número 16 (Ref: 51)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-03-16"
+  },
+  {
+    "id": "q-52",
+    "subject": "História",
+    "difficulty": "medium",
+    "statement": "Pergunta de História nível MEDIUM - Número 17 (Ref: 52)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-06-17"
+  },
+  {
+    "id": "q-53",
+    "subject": "Geografia",
+    "difficulty": "medium",
+    "statement": "Pergunta de Geografia nível MEDIUM - Número 18 (Ref: 53)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-03-18"
+  },
+  {
+    "id": "q-54",
+    "subject": "Geografia",
+    "difficulty": "medium",
+    "statement": "Pergunta de Geografia nível MEDIUM - Número 19 (Ref: 54)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-04-19"
+  },
+  {
+    "id": "q-55",
+    "subject": "Matemática",
+    "difficulty": "medium",
+    "statement": "Pergunta de Matemática nível MEDIUM - Número 20 (Ref: 55)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-01-20"
+  },
+  {
+    "id": "q-56",
+    "subject": "Português",
+    "difficulty": "medium",
+    "statement": "Pergunta de Português nível MEDIUM - Número 21 (Ref: 56)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-07-21"
+  },
+  {
+    "id": "q-57",
+    "subject": "Geografia",
+    "difficulty": "medium",
+    "statement": "Pergunta de Geografia nível MEDIUM - Número 22 (Ref: 57)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-05-22"
+  },
+  {
+    "id": "q-58",
+    "subject": "Geografia",
+    "difficulty": "medium",
+    "statement": "Pergunta de Geografia nível MEDIUM - Número 23 (Ref: 58)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-06-23"
+  },
+  {
+    "id": "q-59",
+    "subject": "História",
+    "difficulty": "medium",
+    "statement": "Pergunta de História nível MEDIUM - Número 24 (Ref: 59)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-07-24"
+  },
+  {
+    "id": "q-60",
+    "subject": "Matemática",
+    "difficulty": "medium",
+    "statement": "Pergunta de Matemática nível MEDIUM - Número 25 (Ref: 60)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-03-10"
+  },
+  {
+    "id": "q-61",
+    "subject": "Geografia",
+    "difficulty": "medium",
+    "statement": "Pergunta de Geografia nível MEDIUM - Número 26 (Ref: 61)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-07-11"
+  },
+  {
+    "id": "q-62",
+    "subject": "Ciências",
+    "difficulty": "medium",
+    "statement": "Pergunta de Ciências nível MEDIUM - Número 27 (Ref: 62)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-06-12"
+  },
+  {
+    "id": "q-63",
+    "subject": "Matemática",
+    "difficulty": "medium",
+    "statement": "Pergunta de Matemática nível MEDIUM - Número 28 (Ref: 63)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-07-13"
+  },
+  {
+    "id": "q-64",
+    "subject": "Português",
+    "difficulty": "medium",
+    "statement": "Pergunta de Português nível MEDIUM - Número 29 (Ref: 64)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-02-14"
+  },
+  {
+    "id": "q-65",
+    "subject": "Ciências",
+    "difficulty": "medium",
+    "statement": "Pergunta de Ciências nível MEDIUM - Número 30 (Ref: 65)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-06-15"
+  },
+  {
+    "id": "q-66",
+    "subject": "Português",
+    "difficulty": "medium",
+    "statement": "Pergunta de Português nível MEDIUM - Número 31 (Ref: 66)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-04-16"
+  },
+  {
+    "id": "q-67",
+    "subject": "Matemática",
+    "difficulty": "medium",
+    "statement": "Pergunta de Matemática nível MEDIUM - Número 32 (Ref: 67)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-09-17"
+  },
+  {
+    "id": "q-68",
+    "subject": "Geografia",
+    "difficulty": "medium",
+    "statement": "Pergunta de Geografia nível MEDIUM - Número 33 (Ref: 68)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-07-18"
+  },
+  {
+    "id": "q-69",
+    "subject": "Ciências",
+    "difficulty": "medium",
+    "statement": "Pergunta de Ciências nível MEDIUM - Número 34 (Ref: 69)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-08-19"
+  },
+  {
+    "id": "q-70",
+    "subject": "Português",
+    "difficulty": "medium",
+    "statement": "Pergunta de Português nível MEDIUM - Número 35 (Ref: 70)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-09-20"
+  },
+  {
+    "id": "q-71",
+    "subject": "Ciências",
+    "difficulty": "hard",
+    "statement": "Pergunta de Ciências nível HARD - Número 1 (Ref: 71)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-04-21"
+  },
+  {
+    "id": "q-72",
+    "subject": "Português",
+    "difficulty": "hard",
+    "statement": "Pergunta de Português nível HARD - Número 2 (Ref: 72)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-03-22"
+  },
+  {
+    "id": "q-73",
+    "subject": "Matemática",
+    "difficulty": "hard",
+    "statement": "Pergunta de Matemática nível HARD - Número 3 (Ref: 73)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-04-23"
+  },
+  {
+    "id": "q-74",
+    "subject": "Geografia",
+    "difficulty": "hard",
+    "statement": "Pergunta de Geografia nível HARD - Número 4 (Ref: 74)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-07-24"
+  },
+  {
+    "id": "q-75",
+    "subject": "Português",
+    "difficulty": "hard",
+    "statement": "Pergunta de Português nível HARD - Número 5 (Ref: 75)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-05-10"
+  },
+  {
+    "id": "q-76",
+    "subject": "História",
+    "difficulty": "hard",
+    "statement": "Pergunta de História nível HARD - Número 6 (Ref: 76)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-09-11"
+  },
+  {
+    "id": "q-77",
+    "subject": "Português",
+    "difficulty": "hard",
+    "statement": "Pergunta de Português nível HARD - Número 7 (Ref: 77)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-07-12"
+  },
+  {
+    "id": "q-78",
+    "subject": "Geografia",
+    "difficulty": "hard",
+    "statement": "Pergunta de Geografia nível HARD - Número 8 (Ref: 78)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-02-13"
+  },
+  {
+    "id": "q-79",
+    "subject": "História",
+    "difficulty": "hard",
+    "statement": "Pergunta de História nível HARD - Número 9 (Ref: 79)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-05-14"
+  },
+  {
+    "id": "q-80",
+    "subject": "História",
+    "difficulty": "hard",
+    "statement": "Pergunta de História nível HARD - Número 10 (Ref: 80)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-07-15"
+  },
+  {
+    "id": "q-81",
+    "subject": "Geografia",
+    "difficulty": "hard",
+    "statement": "Pergunta de Geografia nível HARD - Número 11 (Ref: 81)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-07-16"
+  },
+  {
+    "id": "q-82",
+    "subject": "História",
+    "difficulty": "hard",
+    "statement": "Pergunta de História nível HARD - Número 12 (Ref: 82)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-09-17"
+  },
+  {
+    "id": "q-83",
+    "subject": "Geografia",
+    "difficulty": "hard",
+    "statement": "Pergunta de Geografia nível HARD - Número 13 (Ref: 83)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-07-18"
+  },
+  {
+    "id": "q-84",
+    "subject": "Ciências",
+    "difficulty": "hard",
+    "statement": "Pergunta de Ciências nível HARD - Número 14 (Ref: 84)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-07-19"
+  },
+  {
+    "id": "q-85",
+    "subject": "Português",
+    "difficulty": "hard",
+    "statement": "Pergunta de Português nível HARD - Número 15 (Ref: 85)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-09-20"
+  },
+  {
+    "id": "q-86",
+    "subject": "Ciências",
+    "difficulty": "hard",
+    "statement": "Pergunta de Ciências nível HARD - Número 16 (Ref: 86)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-02-21"
+  },
+  {
+    "id": "q-87",
+    "subject": "Português",
+    "difficulty": "hard",
+    "statement": "Pergunta de Português nível HARD - Número 17 (Ref: 87)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-06-22"
+  },
+  {
+    "id": "q-88",
+    "subject": "Ciências",
+    "difficulty": "hard",
+    "statement": "Pergunta de Ciências nível HARD - Número 18 (Ref: 88)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-06-23"
+  },
+  {
+    "id": "q-89",
+    "subject": "Matemática",
+    "difficulty": "hard",
+    "statement": "Pergunta de Matemática nível HARD - Número 19 (Ref: 89)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-03-24"
+  },
+  {
+    "id": "q-90",
+    "subject": "Geografia",
+    "difficulty": "hard",
+    "statement": "Pergunta de Geografia nível HARD - Número 20 (Ref: 90)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-06-10"
+  },
+  {
+    "id": "q-91",
+    "subject": "Geografia",
+    "difficulty": "hard",
+    "statement": "Pergunta de Geografia nível HARD - Número 21 (Ref: 91)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-09-11"
+  },
+  {
+    "id": "q-92",
+    "subject": "Matemática",
+    "difficulty": "hard",
+    "statement": "Pergunta de Matemática nível HARD - Número 22 (Ref: 92)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-05-12"
+  },
+  {
+    "id": "q-93",
+    "subject": "Ciências",
+    "difficulty": "hard",
+    "statement": "Pergunta de Ciências nível HARD - Número 23 (Ref: 93)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-02-13"
+  },
+  {
+    "id": "q-94",
+    "subject": "História",
+    "difficulty": "hard",
+    "statement": "Pergunta de História nível HARD - Número 24 (Ref: 94)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-05-14"
+  },
+  {
+    "id": "q-95",
+    "subject": "Matemática",
+    "difficulty": "hard",
+    "statement": "Pergunta de Matemática nível HARD - Número 25 (Ref: 95)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-02-15"
+  },
+  {
+    "id": "q-96",
+    "subject": "Geografia",
+    "difficulty": "hard",
+    "statement": "Pergunta de Geografia nível HARD - Número 26 (Ref: 96)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-03-16"
+  },
+  {
+    "id": "q-97",
+    "subject": "Geografia",
+    "difficulty": "hard",
+    "statement": "Pergunta de Geografia nível HARD - Número 27 (Ref: 97)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-03-17"
+  },
+  {
+    "id": "q-98",
+    "subject": "Ciências",
+    "difficulty": "hard",
+    "statement": "Pergunta de Ciências nível HARD - Número 28 (Ref: 98)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-05-18"
+  },
+  {
+    "id": "q-99",
+    "subject": "História",
+    "difficulty": "hard",
+    "statement": "Pergunta de História nível HARD - Número 29 (Ref: 99)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-03-19"
+  },
+  {
+    "id": "q-100",
+    "subject": "Ciências",
+    "difficulty": "hard",
+    "statement": "Pergunta de Ciências nível HARD - Número 30 (Ref: 100)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-05-20"
+  },
+  {
+    "id": "q-101",
+    "subject": "Ciências",
+    "difficulty": "hard",
+    "statement": "Pergunta de Ciências nível HARD - Número 31 (Ref: 101)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-07-21"
+  },
+  {
+    "id": "q-102",
+    "subject": "História",
+    "difficulty": "hard",
+    "statement": "Pergunta de História nível HARD - Número 32 (Ref: 102)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-07-22"
+  },
+  {
+    "id": "q-103",
+    "subject": "Geografia",
+    "difficulty": "hard",
+    "statement": "Pergunta de Geografia nível HARD - Número 33 (Ref: 103)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-01-23"
+  },
+  {
+    "id": "q-104",
+    "subject": "Geografia",
+    "difficulty": "hard",
+    "statement": "Pergunta de Geografia nível HARD - Número 34 (Ref: 104)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-08-24"
+  },
+  {
+    "id": "q-105",
+    "subject": "Português",
+    "difficulty": "hard",
+    "statement": "Pergunta de Português nível HARD - Número 35 (Ref: 105)",
+    "options": [
+      "Opção A",
+      "Opção B (Correta)",
+      "Opção C",
+      "Opção D"
+    ],
+    "correctAnswer": 1,
+    "lastUsedAt": "2024-07-10"
+  }
+]
